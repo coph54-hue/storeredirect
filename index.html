@@ -26,7 +26,7 @@
     function jump() {
         const searchParams = new URLSearchParams(window.location.search)
 
-        // e.g. https://github.com/coph54-hue/storeredirect/?androidid=com.ganymede.zetaevent&iosid=id6670420799&defaulturl=zetadivision.com
+        // https://coph54-hue.github.io/storeredirect/?androidid=com.ganymede.zetaevent&iosid=id6670420799&defaulturl=zetadivision.com
         const os = getMobileOperatingSystem();
         if (os == "Android" && searchParams.get('androidid') != null) {
             window.location.href = "https://play.google.com/store/apps/details?id=" + searchParams.get('androidid');
